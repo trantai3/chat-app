@@ -50,3 +50,4 @@
 - chore: track frontend scaffold [2026-04-15T22:28:10+07:00]
 - chore: record auth model progress [2026-04-16T01:09:48+07:00]
 - chore: record message model progress [2026-04-16T03:51:26+07:00]
+- chore: note db connection wiring [2026-04-16T06:33:04+07:00]
