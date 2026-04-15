@@ -48,3 +48,4 @@
 - chore: summarize progress before push [2026-04-20T21:00:00+07:00]
 - chore: note backend package setup [2026-04-15T19:46:32+07:00]
 - chore: track frontend scaffold [2026-04-15T22:28:10+07:00]
+- chore: record auth model progress [2026-04-16T01:09:48+07:00]
