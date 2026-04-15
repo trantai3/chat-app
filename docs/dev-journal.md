@@ -46,3 +46,4 @@
 - chore: note image upload flow [2026-04-20T15:36:44+07:00]
 - chore: note chat list state [2026-04-20T18:18:22+07:00]
 - chore: summarize progress before push [2026-04-20T21:00:00+07:00]
+- chore: note backend package setup [2026-04-15T19:46:32+07:00]
