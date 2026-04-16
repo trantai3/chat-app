@@ -58,3 +58,4 @@
 - chore: note message routes [2026-04-16T20:01:13+07:00]
 - chore: note auth middleware [2026-04-16T22:42:51+07:00]
 - chore: note upload middleware [2026-04-17T01:24:29+07:00]
+- chore: note backend entry wiring [2026-04-17T04:06:07+07:00]
