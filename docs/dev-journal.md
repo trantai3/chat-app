@@ -56,3 +56,4 @@
 - chore: note message controller draft [2026-04-16T14:37:58+07:00]
 - chore: note auth routes [2026-04-16T17:19:36+07:00]
 - chore: note message routes [2026-04-16T20:01:13+07:00]
+- chore: note auth middleware [2026-04-16T22:42:51+07:00]
