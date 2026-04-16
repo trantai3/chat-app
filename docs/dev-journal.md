@@ -53,3 +53,4 @@
 - chore: note db connection wiring [2026-04-16T06:33:04+07:00]
 - chore: note cloudinary config [2026-04-16T09:14:42+07:00]
 - chore: note auth controller draft [2026-04-16T11:56:20+07:00]
+- chore: note message controller draft [2026-04-16T14:37:58+07:00]
