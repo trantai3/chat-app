@@ -60,3 +60,4 @@
 - chore: note upload middleware [2026-04-17T01:24:29+07:00]
 - chore: note backend entry wiring [2026-04-17T04:06:07+07:00]
 - chore: record axios client setup [2026-04-17T06:47:45+07:00]
+- chore: record auth store flow [2026-04-17T09:29:23+07:00]
