@@ -65,3 +65,4 @@
 - chore: record theme store setup [2026-04-17T14:52:39+07:00]
 - chore: note app shell wiring [2026-04-17T17:34:17+07:00]
 - chore: note navbar structure [2026-04-17T20:15:55+07:00]
+- chore: note auth image pattern [2026-04-17T22:57:33+07:00]
