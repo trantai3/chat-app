@@ -66,3 +66,4 @@
 - chore: note app shell wiring [2026-04-17T17:34:17+07:00]
 - chore: note navbar structure [2026-04-17T20:15:55+07:00]
 - chore: note auth image pattern [2026-04-17T22:57:33+07:00]
+- chore: note login page layout [2026-04-18T01:39:11+07:00]
