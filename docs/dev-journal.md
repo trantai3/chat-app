@@ -67,3 +67,4 @@
 - chore: note navbar structure [2026-04-17T20:15:55+07:00]
 - chore: note auth image pattern [2026-04-17T22:57:33+07:00]
 - chore: note login page layout [2026-04-18T01:39:11+07:00]
+- chore: note signup page layout [2026-04-18T04:20:49+07:00]
