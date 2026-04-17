@@ -63,3 +63,4 @@
 - chore: record auth store flow [2026-04-17T09:29:23+07:00]
 - chore: record chat store flow [2026-04-17T12:11:01+07:00]
 - chore: record theme store setup [2026-04-17T14:52:39+07:00]
+- chore: note app shell wiring [2026-04-17T17:34:17+07:00]
