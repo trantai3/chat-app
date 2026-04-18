@@ -71,3 +71,4 @@
 - chore: note home page shell [2026-04-18T07:02:27+07:00]
 - chore: note profile page shell [2026-04-18T09:44:05+07:00]
 - chore: note settings page shell [2026-04-18T12:25:43+07:00]
+- chore: note constants cleanup [2026-04-18T15:07:21+07:00]
