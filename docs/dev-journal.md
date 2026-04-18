@@ -74,3 +74,4 @@
 - chore: note constants cleanup [2026-04-18T15:07:21+07:00]
 - chore: note main entrypoint [2026-04-18T17:48:59+07:00]
 - chore: note base styles [2026-04-18T20:30:37+07:00]
+- chore: record vite config [2026-04-18T23:12:15+07:00]
