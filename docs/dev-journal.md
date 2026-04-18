@@ -76,3 +76,4 @@
 - chore: note base styles [2026-04-18T20:30:37+07:00]
 - chore: record vite config [2026-04-18T23:12:15+07:00]
 - chore: record tailwind config [2026-04-19T01:53:53+07:00]
+- chore: record eslint config [2026-04-19T04:35:31+07:00]
