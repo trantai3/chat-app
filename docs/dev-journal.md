@@ -80,3 +80,4 @@
 - chore: record postcss config [2026-04-19T07:17:09+07:00]
 - chore: note public asset pass [2026-04-19T09:58:47+07:00]
 - chore: note favicon asset [2026-04-19T12:40:24+07:00]
+- chore: note avatar asset [2026-04-19T15:22:02+07:00]
