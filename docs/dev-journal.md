@@ -78,3 +78,4 @@
 - chore: record tailwind config [2026-04-19T01:53:53+07:00]
 - chore: record eslint config [2026-04-19T04:35:31+07:00]
 - chore: record postcss config [2026-04-19T07:17:09+07:00]
+- chore: note public asset pass [2026-04-19T09:58:47+07:00]
