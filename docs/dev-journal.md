@@ -90,3 +90,4 @@
 - chore: note profile update flow [2026-04-20T10:13:28+07:00]
 - chore: note theme preference flow [2026-04-20T12:55:06+07:00]
 - chore: note image upload flow [2026-04-20T15:36:44+07:00]
+- chore: note chat list state [2026-04-20T18:18:22+07:00]
