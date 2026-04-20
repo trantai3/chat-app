@@ -88,3 +88,4 @@
 - chore: note api message flow [2026-04-20T04:50:12+07:00]
 - chore: note auth request flow [2026-04-20T07:31:50+07:00]
 - chore: note profile update flow [2026-04-20T10:13:28+07:00]
+- chore: note theme preference flow [2026-04-20T12:55:06+07:00]
